@@ -4,17 +4,16 @@ For testing the drm-vX.Y development branch please use:
 (replace X and Y with whatever is the latest branch)
 
 #### FreeBSD 12-CURRENT
-Needed for changes in non-gplv2 part of LinuxKPI.  
+Kernel from here needed if there are changes in non-GPLv2 part of LinuxKPI that has not yet made it upstream.  
 https://github.com/FreeBSDDesktop/freebsd-base/tree/drm-vX.Y  
-(most likely, just building and copying the linuxkpi.ko module will do)
+Upstream repo is merged into master and active development branches on weekly basis so that the repo is up to date with stock kernel. 
 
-#### Kernel Modules
-https://github.com/FreeBSDDesktop/kms-drm/tree/drm-vX.Y-WIP (not fully merged)  
+#### DRM kernel modules and GPLv2 part of LinuxKPI
+https://github.com/FreeBSDDesktop/kms-drm/tree/drm-vX.Y-WIP (not fully merged with upstream driver code)  
 or  
 https://github.com/FreeBSDDesktop/kms-drm/tree/drm-vX.Y (fully merged)  
 
-If there are header changes in LinuxKPI that has not yet made it to  
-base you need to point SYSDIR to that sys folder when building kernel modules.  
+If non-GPLv2 LinuxKPI in the kernel is not yet upstreamed, you need to point SYSDIR to that sys folder when building kernel modules.  
 `make SYSDIR=/path/to/freebsddesktop/freebsd-base/drm-vX.Y-branch/sys`
 
 #### GPU Firmware 
