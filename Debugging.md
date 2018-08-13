@@ -1,3 +1,4 @@
+### Configuration
 For best functionality and "debugability", use the following configuration:
 
 Make sure you have swap partition that can hold a kernel dump.
@@ -24,4 +25,10 @@ dev.drm.drm_debug_persist=1
 
 # '-1' for full debug logging in dmesg (noisy!)
 dev.drm.drm_debug=-1
+```
+
+### Debug
+To debug a kernel dump after reboot use:
+```
+sudo /usr/libexec/kgdb /usr/lib/debug/boot/kernel/kernel.debug /var/crash/vmcore.last
 ```
