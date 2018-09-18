@@ -24,6 +24,8 @@ dev.drm.skip_ddb="1"
 dev.drm.drm_debug_persist=1
 
 # '-1' for full debug logging in dmesg (noisy!)
+# Simply change this to 0 when you want to disable debugging.
+# The rest of the settings can remain as is as they do no "harm".
 dev.drm.drm_debug=-1
 ```
 
